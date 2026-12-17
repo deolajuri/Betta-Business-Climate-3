@@ -9,3 +9,15 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[[redirects]]
+  from = "/portfolio.html"
+  to = "/services.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/portfolio"
+  to = "/services.html"
+  status = 301
+  force = true
