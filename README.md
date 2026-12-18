@@ -2,7 +2,7 @@
 
 Upload all extracted files to the existing GitHub repository root, replacing matching files. Delete the old portfolio.html, portfolio.js, projects-data.js, blog-data.js and portfolio-detail.webp from GitHub (uploads do not delete old files). Netlify redirects legacy portfolio URLs to Services. No build command; publish directory `.`; branch `main`. Enable Netlify form detection and configure email notifications, then test submissions.
 
-Pages: Home, About, Services, Contact. Slideshow and original design retained. Promotional images include generated concepts, not verified company projects. Image credits are in the Contact page privacy section. Verify publishing rights for supplied photos before launch.
+Pages: Home, About, Services, Contact. Slideshow and original design retained. Promotional images include generated concepts, not verified company projects. Generated imagery is promotional, not a record of completed company projects. Verify publishing rights for supplied photos before launch.
 
 ## V8 update
 Expanded all ten services, reduced vertical spacing, added service navigation, delivery approach and quotation guidance. Revised company-specific privacy copy; review it against actual company practices before launch.
@@ -14,3 +14,5 @@ Removed decorative section labels, redundant headings above headings and hero ed
 Updated Related Companies descriptions; added the independent Architectural Motion Study to the homepage. Upload all files to the existing GitHub repository root.
 
 V12: Removed visible slideshow counters and controls. Animations autoplay in view, pause on hover, respect reduced motion, and retain a keyboard-focus-only pause/play control.
+
+V13: Added clickable company email and telephone to all four page footers and the Contact page. Removed the two requested privacy subsections. Configure Netlify submission notifications to bettabusinessmails@gmail.com; publishing the email does not automatically configure notifications.

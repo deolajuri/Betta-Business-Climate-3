@@ -25,3 +25,6 @@
 
 /* V12: uninterrupted presentation; keyboard-only visible motion control. */
 .exhibit{position:relative}.motion-access{position:absolute;top:12px;left:12px;z-index:10;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap;padding:0;border:0}.motion-access:focus-visible{clip-path:none;width:auto;height:auto;padding:10px 16px;background:white;color:#0d2336;outline:2px solid #c77612;outline-offset:3px}.exhibit-side{justify-content:space-between}.exhibit.paused .exhibit-wipe,.exhibit.paused .exhibit-main img,.exhibit.paused .exhibit-side>div:last-child{animation-play-state:paused}
+
+/* V13: direct contact details */
+.footer-contact{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid #3d5060}.footer-grid .footer-contact a{overflow-wrap:anywhere;color:#fff;font-size:14px}.direct-contact{margin-top:24px;padding:18px 0;border-block:1px solid var(--line)}.direct-contact h3{font-size:20px;margin-bottom:12px}.direct-contact a{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;color:var(--navy);text-decoration:underline;text-underline-offset:4px;margin:8px 0}.direct-contact a:hover{color:#925107}.footer-contact a:focus-visible,.direct-contact a:focus-visible{outline:2px solid #c77612;outline-offset:4px}
