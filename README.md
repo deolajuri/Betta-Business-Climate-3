@@ -23,3 +23,6 @@ Upload all extracted files to repository root on main, including new site-v19.cs
 V20: Updated company email and three international-format telephone links across all four pages. Update Netlify form notification recipient separately.
 
 V21: Email and telephone outline icons added to all footer contact links and the Contact page. Stylesheet: site-v21.css.
+
+## V22: Rotating Earth
+The homepage's animated sheet graphic beside the photo slideshow has been replaced by a full-colour rotating, tilted globe with a copper orbital ring. The globe uses a local, stylised map texture derived from QGIS's bundled world cartography; no network requests, framework or additional build step are required. The texture is embedded in globe-v22.js for local preview, and globe-static.webp serves as a non-JavaScript fallback. Existing slideshow, four pages, architectural motion study, contact details and Netlify form remain unchanged. Upload all extracted files, including site-v22.css, site-v22.js, globe-v22.js and globe-static.webp, to GitHub's repository root.
