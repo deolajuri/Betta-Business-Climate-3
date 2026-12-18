@@ -9,3 +9,6 @@ Expanded all ten services, reduced vertical spacing, added service navigation, d
 
 ## V9 update
 Removed decorative section labels, redundant headings above headings and hero editorial stamps. Retained slideshow controls, substantive copy, accessibility text and image provenance notice.
+
+## V11
+Updated Related Companies descriptions; added the independent Architectural Motion Study to the homepage. Upload all files to the existing GitHub repository root.
