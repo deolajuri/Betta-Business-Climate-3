@@ -16,3 +16,6 @@ Updated Related Companies descriptions; added the independent Architectural Moti
 V12: Removed visible slideshow counters and controls. Animations autoplay in view, pause on hover, respect reduced motion, and retain a keyboard-focus-only pause/play control.
 
 V13: Added clickable company email and telephone to all four page footers and the Contact page. Removed the two requested privacy subsections. Configure Netlify submission notifications to bettabusinessmails@gmail.com; publishing the email does not automatically configure notifications.
+
+## V19 deployment
+Upload all extracted files to repository root on main, including new site-v19.css and site-v19.js. First fold starts about 2.2 seconds after the hero becomes visible, then repeats every 4.5 seconds. Reduced-motion preferences disable automatic motion.
