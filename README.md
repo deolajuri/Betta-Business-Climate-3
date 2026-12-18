@@ -12,3 +12,5 @@ Removed decorative section labels, redundant headings above headings and hero ed
 
 ## V11
 Updated Related Companies descriptions; added the independent Architectural Motion Study to the homepage. Upload all files to the existing GitHub repository root.
+
+V12: Removed visible slideshow counters and controls. Animations autoplay in view, pause on hover, respect reduced motion, and retain a keyboard-focus-only pause/play control.
