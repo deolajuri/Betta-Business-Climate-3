@@ -21,3 +21,5 @@ V13: Added clickable company email and telephone to all four page footers and th
 Upload all extracted files to repository root on main, including new site-v19.css and site-v19.js. First fold starts about 2.2 seconds after the hero becomes visible, then repeats every 4.5 seconds. Reduced-motion preferences disable automatic motion.
 
 V20: Updated company email and three international-format telephone links across all four pages. Update Netlify form notification recipient separately.
+
+V21: Email and telephone outline icons added to all footer contact links and the Contact page. Stylesheet: site-v21.css.
