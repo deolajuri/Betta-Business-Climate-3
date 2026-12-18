@@ -20,7 +20,15 @@ function motionCycle(stage,button,delay,advance,onState){
  sync();
 }
 (()=>{const stage=document.querySelector('.exhibit');if(!stage)return;const img=document.querySelector('#exhibit-image'),title=document.querySelector('#exhibit-title'),desc=document.querySelector('#exhibit-description');let i=0;
-function advance(){i=(i+1)%exhibitData.length;const d=exhibitData[i];stage.classList.remove('changing');void stage.offsetWidth;stage.classList.add('changing');img.srcset=d[0]+'-small.webp 720w, '+d[0]+'.webp 1600w';img.src=d[0]+'.webp';img.alt=d[1];title.textContent=d[2];desc.textContent=d[3];stage.style.setProperty('--scene',d[4]);stage.style.setProperty('--scene-accent',d[5]);}
+const overlay=stage.querySelector('.sheet-overlay');
+exhibitData.forEach(d=>{const preload=new Image();preload.src=d[0]+'-small.webp'});
+function advance(){
+ const old=img.currentSrc||img.src;overlay.replaceChildren();
+ for(let n=0;n<4;n++){const strip=document.createElement('div');strip.className='sheet-strip';strip.style.setProperty('--n',n);strip.style.backgroundImage=`url("${old}")`;overlay.append(strip)}
+ i=(i+1)%exhibitData.length;const d=exhibitData[i];stage.classList.remove('changing');void stage.offsetWidth;stage.classList.add('changing');
+ img.srcset=d[0]+'-small.webp 720w, '+d[0]+'.webp 1600w';img.src=d[0]+'.webp';img.alt=d[1];title.textContent=d[2];desc.textContent=d[3];stage.style.setProperty('--scene',d[4]);stage.style.setProperty('--scene-accent',d[5]);
+ setTimeout(()=>overlay.replaceChildren(),1500);
+}
 motionCycle(stage,document.querySelector('#exhibit-access'),6000,advance,paused=>stage.classList.toggle('paused',paused));})();
 (()=>{const stage=document.querySelector('#architectural-motion');if(!stage)return;const scenes=[...stage.querySelectorAll('.ams-scene')];let i=0;function advance(){i=(i+1)%scenes.length;stage.classList.remove('running');scenes.forEach((scene,j)=>{scene.classList.toggle('active',i===j);scene.setAttribute('aria-hidden',String(i!==j))});void stage.offsetWidth;stage.classList.add('running')}
 motionCycle(stage,document.querySelector('#ams-access'),5000,advance,paused=>{stage.classList.toggle('paused',paused);if(!paused)stage.classList.add('running')});})();
