@@ -34,3 +34,5 @@ The approved transparent architectural sculpture replaces the globe in the homep
 The V23 still artwork is replaced by a newly modelled 3D sculpture inspired by the approved concept, rendered from 96 different angles into a transparent looping animated WebP (sculpture-turntable.webp) with a static fallback. The current slide colour shows through the transparent background. The animation starts when the slideshow is visible, pauses with the existing keyboard-accessible controls, and uses the still in reduced-motion mode. Upload all extracted files at repository root, including site-v24.css, site-v24.js, sculpture-turntable.webp and sculpture-turntable-still.webp. No framework, server rendering or WebGL is necessary to play the animation.
 
 V32: Two WebGL architectural sculptures with physically based materials and independent moving elements. Three.js is loaded from jsDelivr; internet access and WebGL required. Static fallback illustrations remain if unavailable.
+
+V33: hero model replaced by an architectural armillary globe; Nexus model unchanged. Mobile hero canvas capped at 44vw / 180px. Browser rendering not tested.
