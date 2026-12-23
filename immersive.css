@@ -3,3 +3,5 @@
 .lab-stage canvas,.hero-sculpture .mini-model{touch-action:none;min-width:0}.hero-sculpture.model-ready{height:auto;min-height:0;grid-template-columns:minmax(0,1fr)}.mini-play{font:inherit;font-size:12px;min-height:40px;padding:6px 12px;background:transparent;color:inherit;border:1px solid currentColor;border-radius:3px;cursor:pointer}.lab-controls button,.lab-tabs button{min-height:44px}@media(pointer:coarse){.motion-access{position:absolute!important;clip:auto!important;clip-path:none!important;width:auto!important;height:auto!important;opacity:1!important;overflow:visible!important;z-index:5;top:8px;left:8px}.lab-stage canvas{height:280px}.hero-sculpture .mini-model{height:200px}}
 
 .lab-stage{min-height:390px}.lab-stage canvas{height:390px;touch-action:none}.hero-sculpture .mini-model{touch-action:none}@media(max-width:760px){.lab-stage{min-height:280px}.lab-stage canvas{height:280px}}
+
+.hero-sculpture .mini-model{height:340px}.lab-stage{background:radial-gradient(ellipse at 50% 40%,#40596b,#10283b 75%)}@media(max-width:760px){.hero-sculpture .mini-model{height:260px}}
