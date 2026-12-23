@@ -13,10 +13,10 @@ function motionCycle(stage,button,delay,advance,onState){
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const hero=stage.classList.contains("exhibit");
  let stopped=reduce.matches, visible=false, hovered=false, timer, first=true;
- function sync(){clearTimeout(timer);const paused=stopped||!visible||hovered||document.hidden||reduce.matches;onState(paused);button.textContent=stopped?'Play':'Pause';button.setAttribute('aria-label',(stopped?'Play ':'Pause ')+ (stage.id==='architectural-motion'?'architectural animation':'homepage slideshow and sculpture'));if(!paused)timer=setTimeout(()=>{first=false;advance();sync()},hero&&first?2200:delay);}
+ function sync(){clearTimeout(timer);const paused=stopped||!visible||hovered||document.hidden;onState(paused);button.textContent=stopped?'Play':'Pause';button.setAttribute('aria-label',(stopped?'Play ':'Pause ')+ (stage.id==='architectural-motion'?'architectural animation':'homepage slideshow and sculpture'));if(!paused)timer=setTimeout(()=>{first=false;advance();sync()},hero&&first?2200:delay);}
  button.addEventListener('click',()=>{stopped=!stopped;sync()});
- if(!hero){stage.addEventListener('mouseenter',()=>{hovered=true;sync()});stage.addEventListener('mouseleave',()=>{hovered=false;sync()});}
- document.addEventListener('visibilitychange',sync);reduce.addEventListener('change',()=>{stopped=reduce.matches;sync()});
+ if(!hero&&matchMedia('(hover:hover) and (pointer:fine)').matches){stage.addEventListener('mouseenter',()=>{hovered=true;sync()});stage.addEventListener('mouseleave',()=>{hovered=false;sync()});}
+ document.addEventListener('visibilitychange',sync);const change=()=>{stopped=reduce.matches;sync()};if(reduce.addEventListener)reduce.addEventListener('change',change);else if(reduce.addListener)reduce.addListener(change);
  if('IntersectionObserver' in window)new IntersectionObserver(e=>{visible=e[0].isIntersecting;sync()},{threshold:hero?.05:.2}).observe(stage);else visible=true;
  sync();
 }
