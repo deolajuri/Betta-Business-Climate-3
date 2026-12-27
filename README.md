@@ -36,3 +36,5 @@ The V23 still artwork is replaced by a newly modelled 3D sculpture inspired by t
 V32: Two WebGL architectural sculptures with physically based materials and independent moving elements. Three.js is loaded from jsDelivr; internet access and WebGL required. Static fallback illustrations remain if unavailable.
 
 V33: hero model replaced by an architectural armillary globe; Nexus model unchanged. Mobile hero canvas capped at 44vw / 180px. Browser rendering not tested.
+
+V34: replaced the two service-page illustrations with newly generated illustrative photography for Procurement & Logistics and Government & International Contracts, including responsive WebP variants. The scenes are conceptual and not photographs of actual Betta staff, clients, officials or contracts. Other website content and animations are unchanged.
