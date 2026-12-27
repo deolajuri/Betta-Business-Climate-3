@@ -59,3 +59,7 @@
 
 /* V34: service photography adapts to its natural landscape aspect ratio. */
 #division-03 .service-visual img,#division-04 .service-visual img{height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
+
+/* V37: retain the entire portrait roadworks photograph at its full responsive column width. */
+.page-services #division-01 .service-visual{width:100%;background:transparent}
+.page-services #division-01 .service-visual img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:861/1075;object-fit:contain;object-position:center}
