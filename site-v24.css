@@ -60,7 +60,7 @@
 /* V34: service photography adapts to its natural landscape aspect ratio. */
 #division-03 .service-visual img,#division-04 .service-visual img{height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
 
-/* V38: keep the portrait roadworks photo uncropped, with a height comparable to the other service photos. */
+/* V39: slightly enlarge the uncropped portrait roadworks photo while retaining its responsive size cap. */
 .page-services #division-01 .service-visual{width:100%;background:transparent}
-.page-services #division-01 .service-visual img{display:block;width:auto;max-width:100%;height:auto;max-height:clamp(238px,27vw,340px);aspect-ratio:861/1075;object-fit:contain;object-position:center;margin-inline:auto}
-@media(max-width:760px){.page-services #division-01 .service-visual img{max-height:clamp(218px,64vw,265px)}}
+.page-services #division-01 .service-visual img{display:block;width:auto;max-width:100%;height:auto;max-height:clamp(260px,30vw,390px);aspect-ratio:861/1075;object-fit:contain;object-position:center;margin-inline:auto}
+@media(max-width:760px){.page-services #division-01 .service-visual img{max-height:clamp(240px,70vw,300px)}}

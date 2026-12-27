@@ -46,3 +46,5 @@ V36: replaced both V35 human-centred images with separate newly generated object
 V37: Construction & infrastructure on Services now displays the complete roadworks image at its natural portrait aspect ratio, filling its responsive column width rather than being constrained to a short fixed-height frame. Added responsive image selection using the existing files. Other sections, images and animations are unchanged.
 
 V38: reduced the roadworks photograph to a maximum height of 340px on desktop and 265px on mobile, preserving the full portrait frame and centring it to better match neighbouring service images. No other imagery or content was changed.
+
+V39: slightly enlarged the Construction & infrastructure photograph from a maximum of 340px to 390px on desktop and 265px to 300px on mobile while preserving its full portrait composition. Other website content unchanged.
