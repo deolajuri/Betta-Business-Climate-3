@@ -38,3 +38,7 @@ V32: Two WebGL architectural sculptures with physically based materials and inde
 V33: hero model replaced by an architectural armillary globe; Nexus model unchanged. Mobile hero canvas capped at 44vw / 180px. Browser rendering not tested.
 
 V34: replaced the two service-page illustrations with newly generated illustrative photography for Procurement & Logistics and Government & International Contracts, including responsive WebP variants. The scenes are conceptual and not photographs of actual Betta staff, clients, officials or contracts. Other website content and animations are unchanged.
+
+V35: replaced the homepage Government & international contracts card artwork and About page Built around your requirements illustration with two separately generated conceptual photographs and responsive WebP variants. These fictional scenes are not representations of actual employees, clients, officials or Betta contracts. All V34 Services page imagery and other functionality remain unchanged.
+
+V36: replaced both V35 human-centred images with separate newly generated object-only still-life images: a government and international contracts desk composition on Home, and a physical architectural planning model on About. Removed the four unused V35 image variants from this package; V34 service photography and all other website content and functionality remain unchanged. Images are conceptual, not records of actual Betta facilities or contracts.
