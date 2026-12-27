@@ -44,3 +44,5 @@ V35: replaced the homepage Government & international contracts card artwork and
 V36: replaced both V35 human-centred images with separate newly generated object-only still-life images: a government and international contracts desk composition on Home, and a physical architectural planning model on About. Removed the four unused V35 image variants from this package; V34 service photography and all other website content and functionality remain unchanged. Images are conceptual, not records of actual Betta facilities or contracts.
 
 V37: Construction & infrastructure on Services now displays the complete roadworks image at its natural portrait aspect ratio, filling its responsive column width rather than being constrained to a short fixed-height frame. Added responsive image selection using the existing files. Other sections, images and animations are unchanged.
+
+V38: reduced the roadworks photograph to a maximum height of 340px on desktop and 265px on mobile, preserving the full portrait frame and centring it to better match neighbouring service images. No other imagery or content was changed.
